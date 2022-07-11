@@ -17,4 +17,4 @@ GraphCMS is the unique point to create/update/delete a data. He has the responsi
 
 We use GraphCMS Hooks to sinalize when a data changes for the Next.js API and the API will handle to push the data to others services.
 
-<img width="1168" alt="services-architecture" src="https://user-images.githubusercontent.com/2979365/178341869-0724ad12-f1dc-4955-8d52-4b6537597ada.png">
+<img width="1168" alt="services-architecture" src="https://user-images.githubusercontent.com/2979365/178344001-c84da751-dda7-46b6-9b6b-a4ec06bcd4ef.png">
