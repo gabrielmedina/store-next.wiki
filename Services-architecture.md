@@ -1,5 +1,3 @@
-# Services architecture
-
 We use 2 services to store data:
 
 1. [GraphCMS](https://graphcms.com/)
