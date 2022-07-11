@@ -13,7 +13,7 @@ Used to store searchable data. Algolia empowers Builders with the Search and Rec
 
 ## How it works
 
-GraphCMS is the unit point to create/update/delete a data. He has the responsibility to co## mmunicate others system to keep your records fresh. 
+GraphCMS is the unique point to create/update/delete a data. He has the responsibility to communicate others system to keep your records fresh.
 
 We use GraphCMS Hooks to sinalize when a data changes for the Next.js API and the API will handle to push the data to others services.
 
